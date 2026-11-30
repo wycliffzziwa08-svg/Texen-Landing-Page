@@ -1,7 +1,7 @@
 // Edit this file anytime without rebuilding — just refresh index.html in your browser.
 window.TEXEN_CONFIG = {
   // Public Google Drive APK download link:
-  androidApkUrl: "https://drive.google.com/uc?export=download&id=1puf4tjZBfkhZi5fff-bKEIh4XAb4sAE_",
+  androidApkUrl: "https://drive.google.com/file/d/1x1Rf47W5nDNMYmuJKlsEsrg9SjMfpLc2/view?usp=drivesdk",
 
   // Paste your Apple App Store listing link here once live:
   iosAppStoreUrl: "",
