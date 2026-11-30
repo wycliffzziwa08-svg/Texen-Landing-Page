@@ -2,7 +2,7 @@
 
 Marketing and download site for **Texen**, a social app for connecting with people, sharing moments, and keeping conversations going, on Android and iOS.
 
-**Live:** https://wycliffzziwa08-svg.github.io/texen-landing/
+**Live:** will be added later
 
 ## Stack
 React · Tailwind CSS · static hosting on GitHub Pages (no build step)
